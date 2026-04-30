@@ -1,0 +1,5 @@
+streamlit>=1.52.2
+plotly>=5.24.1
+numpy>=1.26.4
+pandas>=2.1.4
+pyomo>=6.9.5
