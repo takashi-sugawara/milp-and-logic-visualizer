@@ -4,7 +4,7 @@ An interactive simulator that demonstrates how **AND logic between two binary va
 
 Built with **Pyomo**, **CBC solver**, and **Streamlit**.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app-url.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://milp-and-logic-visualizer-hoypx7fxhhnwwad4kojkge.streamlit.app/)
 
 ---
 
