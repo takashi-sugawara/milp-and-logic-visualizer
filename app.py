@@ -344,26 +344,25 @@ with tab3:
         st.divider()
         st.subheader("Step 3 — Recommended Action")
 
-        _S = "$"  # dollar sign — use variable to avoid SyntaxWarning in f-strings
         if p2_active:
             total_cost_str = f"{pyo.value(model.obj):,.0f}"
             st.success(
                 f"✅ **Activate Product 2's line.**  \n"
-                f"At **{_S}{sens_p2}/unit**, running both Product 1 (b₁=1) AND Product 2 (b₂=1) "
-                f"minimizes total cost to **{_S}{total_cost_str}**.  \n"
+                f"At **USD {sens_p2}/unit**, running both Product 1 (b₁=1) AND Product 2 (b₂=1) "
+                f"minimizes total cost to **USD {total_cost_str}**.  \n"
                 f"The AND condition is **economically justified**."
             )
         elif b1_val and not b2_val:
             st.warning(
                 f"⚠️ **Keep Product 2 idle.**  \n"
-                f"Product 1 is active (b₁=1), but at **{_S}{sens_p2}/unit**, "
+                f"Product 1 is active (b₁=1), but at **USD {sens_p2}/unit**, "
                 f"Product 2's cost is too high to justify activation (b₂=0, z=0).  \n"
                 f"👉 Do NOT activate Product 2's switch."
             )
         else:
             st.info(
                 f"💡 **Use only Product 3 as baseline.**  \n"
-                f"At **{_S}{sens_p2}/unit**, Product 2 is completely uncompetitive.  \n"
+                f"At **USD {sens_p2}/unit**, Product 2 is completely uncompetitive.  \n"
                 f"👉 Neither switch should be activated."
             )
 
